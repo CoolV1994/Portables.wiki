@@ -1,3 +1,4 @@
+```
 /portable
     description: Open the selected Portable item.
     permission: portables.portable.command
@@ -14,3 +15,4 @@
     description: Open a crafting interface.
     permission: portables.WORKBENCH.command
     aliases: [wb,pwb,pct,ctable,craftingtable]
+```
